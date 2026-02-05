@@ -1,0 +1,120 @@
+MIT License
+
+Copyright (c) 2026 Tata Consultancy Services (TCS)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+## Additional Terms
+
+### Content Attribution
+
+This project includes heritage monument content and educational materials that
+are based on historical research. Please attribution should be given when using
+this content for educational or commercial purposes.
+
+### Third-Party Licenses
+
+This software uses the following third-party components:
+
+1. **Unity Engine and Packages**
+   - License: Unity Software EULA (https://unity.com/legal/terms-of-service)
+   - Meta XR SDK: Licensed under Meta Technologies, Inc. SDK License
+   - XR Interaction Toolkit: Apache License 2.0
+
+2. **Audio Processing**
+   - Original content created for this project
+   - Optional: Audacity (GNU General Public License v2.0)
+
+3. **3D Modeling**
+   - Optional: Blender (GNU General Public License v2.0 or later)
+
+### Monument Content
+
+The 3D models, architectural information, and historical content included in
+this project are based on:
+
+- Official heritage documentation
+- UNESCO World Heritage resources
+- Academic research papers
+- Museum collections (with appropriate permissions)
+
+Users are granted the right to use this content for:
+- Educational purposes
+- Non-commercial applications
+- Research and academic work
+- Cultural preservation initiatives
+
+Users should NOT:
+- Use for commercial purposes without permission
+- Remove attribution from heritage content
+- Misrepresent architectural information
+- Claim authorship of heritage documentation
+
+### Patent Rights
+
+TCS grants you a non-exclusive, worldwide, royalty-free patent license to use
+this software as permitted by the MIT License above.
+
+### Trademarks
+
+"VR Heritage Education" and related logos are trademarks of Tata Consultancy
+Services. You may not use these trademarks without express written permission.
+
+### No Warranty
+
+The Software is provided on an "AS IS" basis. TCS makes no warranties, express
+or implied, regarding the historical accuracy of content, fitness for a
+particular purpose, or merchantability.
+
+### Limitation of Liability
+
+In no event shall TCS be liable for any indirect, incidental, special,
+consequential, or punitive damages arising from the use of this software.
+
+---
+
+## How to Use This License
+
+1. Include this LICENSE file in your distribution
+2. Include copyright notice in your software
+3. List any modifications you've made
+4. Provide source code or means to obtain it
+5. Include original license with any distributions
+
+## For Contributors
+
+By contributing to this project, you agree that:
+
+1. Your contributions are licensed under the same MIT License
+2. You have the right to grant these licenses
+3. Your contributions do not infringe on third-party rights
+4. You understand the project's heritage preservation mission
+
+## Commercial Use
+
+For commercial licensing options or permissions, please contact:
+Email: vr-heritage-licensing@tcs.com
+
+---
+
+**License Effective Date**: February 5, 2026  
+**License Version**: 1.0  
+**License Type**: MIT + Heritage Content Terms

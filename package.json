@@ -1,0 +1,72 @@
+{
+  "name": "VR Heritage Education",
+  "version": "1.0.0",
+  "unity": "2022.3",
+  "description": "Immersive Virtual Reality Experience for Heritage Education - Explore Indian heritage monuments interactively",
+  "keywords": [
+    "vr",
+    "heritage",
+    "education",
+    "virtual-reality",
+    "interactive-learning",
+    "monument",
+    "cultural-preservation"
+  ],
+  "author": {
+    "name": "TCS iON",
+    "email": "vr-heritage@tcs.com",
+    "url": "https://www.tcs.com"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tcs/vr-heritage-education.git"
+  },
+  "bugs": {
+    "url": "https://github.com/tcs/vr-heritage-education/issues"
+  },
+  "documentationUrl": "https://docs.vr-heritage.io",
+  "changelog": "Documentation/CHANGELOG.md",
+  "features": [
+    "Interactive monument exploration",
+    "Educational hotspots with narration",
+    "Spatial audio experience",
+    "VR locomotion system",
+    "Performance optimization",
+    "Cross-platform support"
+  ],
+  "platforms": {
+    "android": {
+      "minApiLevel": 29,
+      "targetApiLevel": 31
+    },
+    "windows": {
+      "minVersion": "10",
+      "targetVersion": "11"
+    }
+  },
+  "targetDevices": [
+    "Meta Quest 2",
+    "Meta Quest 3",
+    "Meta Quest Pro",
+    "PC VR (Steam VR)",
+    "Windows Mixed Reality"
+  ],
+  "requirements": {
+    "additionalLibraries": [
+      "WebGL",
+      "Networking",
+      "UnityXR"
+    ],
+    "optionalDependencies": [
+      "Analytics",
+      "Localization"
+    ]
+  },
+  "performance": {
+    "targetFPS": 90,
+    "minFPS": 80,
+    "targetMemory": "1.8 GB",
+    "maxMemory": "2.0 GB"
+  }
+}
